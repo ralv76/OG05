@@ -24,7 +24,6 @@ color = (random.randint(0, 255), random.randint(0, 255), random.randint(0, 255))
 mouse_x = 0
 mouse_y = 0
 
-
 running = True
 while running:
     for event in pygame.event.get():
